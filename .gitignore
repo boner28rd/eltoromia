@@ -26,3 +26,7 @@ Thumbs.db
 source-photos/
 /.vs
 /.gitignore
+
+.vs/
+/.config-studio/backups
+/obj/Debug

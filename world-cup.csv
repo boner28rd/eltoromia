@@ -1,0 +1,70 @@
+Date,Stage,City,HomeTeam,AwayTeam
+2026-06-12,Group Stage,Los Angeles,USA,Paraguay
+2026-06-12,Group Stage,San Francisco Bay Area,Qatar,Switzerland
+2026-06-12,Group Stage,New York/New Jersey,Brazil,Morocco
+
+2026-06-15,Group Stage,Atlanta,Spain,Croatia
+2026-06-15,Group Stage,Miami,Saudi Arabia,Uruguay
+2026-06-15,Group Stage,Dallas,Netherlands,Japan
+
+2026-06-16,Group Stage,Seattle,Belgium,Egypt
+2026-06-16,Group Stage,Boston,Iraq,Norway
+2026-06-16,Group Stage,Los Angeles,Iran,New Zealand
+
+2026-06-17,Group Stage,San Francisco Bay Area,Austria,Jordan
+2026-06-17,Group Stage,Philadelphia,Ivory Coast,Ecuador
+
+2026-06-19,Group Stage,Seattle,USA,Australia
+2026-06-19,Group Stage,Atlanta,Czech Republic,South Africa
+2026-06-19,Group Stage,Miami,Uruguay,Cape Verde
+
+2026-06-20,Group Stage,Boston,Scotland,Morocco
+2026-06-20,Group Stage,New York/New Jersey,France,Senegal
+
+2026-06-21,Group Stage,Philadelphia,Brazil,Haiti
+
+2026-06-22,Group Stage,Seattle,Turkey,Paraguay
+2026-06-22,Group Stage,San Francisco Bay Area,Jordan,Algeria
+2026-06-22,Group Stage,Atlanta,Spain,South Korea
+2026-06-22,Group Stage,Miami,Uruguay,Egypt
+
+2026-06-23,Group Stage,Houston,Netherlands,Sweden
+2026-06-23,Group Stage,Dallas,Argentina,Austria
+2026-06-23,Group Stage,Boston,France,Iraq
+2026-06-23,Group Stage,New York/New Jersey,Norway,Senegal
+
+2026-06-24,Group Stage,Los Angeles,Belgium,Iran
+2026-06-24,Group Stage,Philadelphia,China,Ivory Coast
+
+2026-06-25,Group Stage,Los Angeles,Turkey,USA
+2026-06-25,Group Stage,Seattle,Egypt,Iran
+2026-06-25,Group Stage,San Francisco Bay Area,Paraguay,Australia
+2026-06-25,Group Stage,Atlanta,Morocco,Haiti
+2026-06-25,Group Stage,Miami,Scotland,Brazil
+2026-06-25,Group Stage,Boston,Norway,France
+2026-06-25,Group Stage,Philadelphia,Croatia,Ghana
+2026-06-25,Group Stage,New York/New Jersey,Panama,England
+
+2026-06-28,Round of 32,Los Angeles,2A,2B
+2026-06-29,Round of 32,Houston,1G,2F
+2026-06-30,Round of 32,Dallas,2E,2G
+2026-07-01,Round of 32,Atlanta,1L,3E/F/H
+2026-07-01,Round of 32,Miami,1J,2H
+2026-07-02,Round of 32,Philadelphia,1I,3C/D/H
+2026-07-03,Round of 32,New York/New Jersey,1F,3E
+
+2026-07-04,Round of 16,Philadelphia,W74,W77
+2026-07-05,Round of 16,Atlanta,W66,W68
+2026-07-06,Round of 16,Dallas,W83,W84
+2026-07-07,Round of 16,New York/New Jersey,W76,W78
+
+2026-07-09,Quarter-final,Boston,W89,W90
+2026-07-10,Quarter-final,Miami,W91,W92
+2026-07-11,Quarter-final,Los Angeles,W93,W94
+
+2026-07-14,Semi-final,Atlanta,W99,W100
+
+2026-07-19,Final,New York/New Jersey,SF1 Winner,SF2 WinnerCLASSIFICATION_PROVIDER=Metadata
+JOBS_ROOT=public/images/jobs
+REVIEW_FOLDER_NAME=_review
+CONFIDENCE_THRESHOLD=0.65

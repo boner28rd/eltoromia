@@ -1,5 +1,6 @@
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import company from "../data/company.json";
+import seoPages from "../data/seo-pages.json";
 import SEO from "../components/ui/SEO.jsx";
 import PageHero from "../components/sections/PageHero.jsx";
 import ContactForm from "../components/sections/ContactForm.jsx";
@@ -11,7 +12,7 @@ export default function Contact() {
 
   return (
     <>
-      <SEO title="Contact Eltoromia | Landscaping Consultation" description="Contact UK landscaping company Eltoromia for patio, paving, fencing, decking, driveway and garden transformation enquiries." image={company.hero.image} />
+      <SEO {...seoPages.contact} />
       <PageHero compact eyebrow="Contact" title="Tell us what your outdoor space needs to become." text="Share your ideas, rough timing and site details. We will shape the next step around your garden, access and preferred season." image="/images/site/contactHero.webp" />
 
       <section className="section-padding">
