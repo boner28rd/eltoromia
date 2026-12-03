@@ -8,7 +8,7 @@ export function ServiceCard({ service, index = 0 }) {
     <Reveal delay={index * 70} className="h-full">
       <Link to={`/services/${service.slug}`} className="group flex h-full flex-col overflow-hidden rounded-lg bg-white shadow-sm ring-1 ring-charcoal/10 transition duration-300 hover:-translate-y-1 hover:shadow-premium">
         <div className="relative h-56 overflow-hidden">
-          <img src={service.image} alt="" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+        <img src={service.thumb || service.image} alt={`${service.title} project`} width="760" height="570" loading="lazy" decoding="async" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
           <div className="absolute inset-0 bg-gradient-to-t from-forest-900/70 to-transparent" />
           <div className="absolute bottom-4 left-4 grid h-12 w-12 place-items-center rounded-full bg-white text-forest-800">
             <Icon name={service.icon} />

@@ -1,5 +1,6 @@
 import faqs from "../data/faq.json";
 import company from "../data/company.json";
+import seoPages from "../data/seo-pages.json";
 import SEO from "../components/ui/SEO.jsx";
 import PageHero from "../components/sections/PageHero.jsx";
 import FAQAccordion from "../components/sections/FAQAccordion.jsx";
@@ -11,7 +12,7 @@ export default function FAQs() {
 
   return (
     <>
-      <SEO title="FAQs | Eltoromia Landscaping" description="Answers to common landscaping project questions about design, drainage, paving, permissions, waste, phasing and aftercare." image={company.hero.image} />
+      <SEO {...seoPages.faqs} />
       <PageHero compact eyebrow="FAQs" title="Clear answers before the first shovel goes in." text="Practical information about planning, materials, construction, site care and aftercare for landscaping and outdoor construction projects." image="/images/site/faqHero.webp" />
       <section className="section-padding">
         <div className="container-page grid gap-10 lg:grid-cols-[0.72fr_1.28fr]">

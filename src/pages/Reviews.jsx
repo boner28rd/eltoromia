@@ -1,6 +1,7 @@
 import { Star } from "lucide-react";
 import reviews from "../data/reviews.json";
 import company from "../data/company.json";
+import seoPages from "../data/seo-pages.json";
 import SEO from "../components/ui/SEO.jsx";
 import PageHero from "../components/sections/PageHero.jsx";
 import CTASection from "../components/sections/CTASection.jsx";
@@ -10,7 +11,7 @@ import SectionHeader from "../components/ui/SectionHeader.jsx";
 export default function Reviews() {
   return (
     <>
-      <SEO title="Reviews | Eltoromia Landscaping" description="Read reviews for Eltoromia landscaping, patio, driveway, fencing and garden transformation projects." image={company.hero.image} />
+      <SEO {...seoPages.reviews} />
       <PageHero compact eyebrow="Reviews" title="4.8 out of 5, across 33 reviews." text="Every review below is a real one from our Bark profile. Most of them mention the same things: a tidy site, a fair price, and being told what was going to happen before it happened." image="/images/site/reviewsHero.webp" />
       <section className="section-padding">
         <div className="container-page grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">

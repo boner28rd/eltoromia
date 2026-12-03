@@ -1,5 +1,33 @@
 # Eltoromia Website
 
+## SEO and launch settings
+
+The canonical production domain is `https://eltoromia.co.uk`. Canonical metadata,
+social previews, structured data, and the generated sitemap use this hostname by
+default; preview deployments should override it if they need a different canonical
+origin or should be kept out of search.
+
+Set these build-time variables in the deployment environment:
+
+- `VITE_PUBLIC_SITE_URL=https://eltoromia.co.uk`
+- `VITE_SITE_INDEXABLE=true`
+
+The build uses the configured URL for canonical and social metadata and generates
+`sitemap.xml` from the site's static routes and service slugs. Set
+`VITE_SITE_INDEXABLE=false` only when a deployment should not appear in search.
+
+Cloudflare Workers Static Assets reads `public/_headers` for responses served
+directly. Because this project runs its Worker first for route handling,
+`worker.js` also sets cache policy on the responses it returns; keep those rules
+in place when changing the deployment configuration.
+
+`wrangler.jsonc` binds the built `dist/` directory to the Worker and runs the
+Worker before serving assets. The build emits route-specific HTML so canonical
+and social metadata are present before JavaScript runs. The Worker serves those
+pages for routes in the generated manifest and returns the branded `404.html`
+with an HTTP 404 for unknown page routes. Build before deploying so the manifest
+and sitemap match the current service data.
+
 ## Local Image Sorting Utility
 
 Run a dry-run scan of `source-photos`:

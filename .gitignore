@@ -436,3 +436,4 @@ image-sort.config.local.json
 # is deliberately NOT in the repo: the site only serves the WebP derivatives
 # under public/images/. Back this folder up separately.
 source-photos/
+/.vite/deps

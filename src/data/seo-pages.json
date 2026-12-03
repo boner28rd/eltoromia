@@ -1,0 +1,32 @@
+{
+  "about": {
+    "title": "About Eltoromia | Landscaping Craft, Process & Team",
+    "description": "Learn about Eltoromia, a Surrey landscaping company, and the team and process behind its outdoor construction work.",
+    "image": "/images/site/aboutHero.webp"
+  },
+  "contact": {
+    "title": "Contact Eltoromia | Landscaping Consultation",
+    "description": "Contact Eltoromia about driveways, patios, paving, fencing, decking and garden transformations in Esher and Surrey.",
+    "image": "/images/site/hero.webp"
+  },
+  "faqs": {
+    "title": "Landscaping FAQs | Eltoromia",
+    "description": "Answers to common questions about landscaping, drainage, paving, permissions, waste, project phasing and aftercare.",
+    "image": "/images/site/hero.webp"
+  },
+  "projects": {
+    "title": "Landscaping Projects in Surrey | Eltoromia",
+    "description": "View Eltoromia's driveway, patio, fencing, decking and garden transformation projects across Surrey and South West London.",
+    "image": "/images/site/projectsHero.webp"
+  },
+  "reviews": {
+    "title": "Customer Reviews | Eltoromia Landscaping",
+    "description": "Read customer reviews of Eltoromia's landscaping, patio, driveway, fencing and garden transformation work.",
+    "image": "/images/site/reviewsHero.webp"
+  },
+  "services": {
+    "title": "Landscaping Services | Patios, Paving & Driveways | Eltoromia",
+    "description": "Explore Eltoromia's landscaping services, including patios, paving, fencing, decking, brickwork, driveways and garden transformations.",
+    "image": "/images/site/servicesHero.webp"
+  }
+}

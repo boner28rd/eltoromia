@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 import projects from "../data/projects.json";
+import seoPages from "../data/seo-pages.json";
 import SEO from "../components/ui/SEO.jsx";
 import PageHero from "../components/sections/PageHero.jsx";
 import ProjectsGrid from "../components/sections/ProjectsGrid.jsx";
@@ -19,11 +20,7 @@ export default function Projects() {
 
   return (
     <>
-      <SEO
-        title="Our Work | Eltoromia Landscaping, Esher"
-        description="Real Eltoromia projects across Surrey and South West London: driveways, patios, paths, decking, fencing, brickwork, artificial grass and full garden transformations, with before and after photos."
-        image="/images/site/projectsHero.webp"
-      />
+      <SEO {...seoPages.projects} />
       <PageHero
         compact
         eyebrow="Our work"

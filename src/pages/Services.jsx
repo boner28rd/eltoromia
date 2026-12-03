@@ -1,5 +1,6 @@
 import company from "../data/company.json";
 import services from "../data/services.json";
+import seoPages from "../data/seo-pages.json";
 import SEO from "../components/ui/SEO.jsx";
 import PageHero from "../components/sections/PageHero.jsx";
 import ServicesGrid from "../components/sections/ServicesGrid.jsx";
@@ -9,7 +10,7 @@ import SectionHeader from "../components/ui/SectionHeader.jsx";
 export default function Services() {
   return (
     <>
-      <SEO title="Landscaping Services | Patios, Paving, Fencing & Driveways | Eltoromia" description="Explore Eltoromia's landscaping services including patios, paving, fencing, decking, brickwork, driveways and full garden transformations." image={services[0].heroImage} />
+      <SEO {...seoPages.services} />
       <PageHero compact eyebrow="Services" title="Everything from a dropped kerb to a whole garden." text="Twelve services, all of them built by the same crew. Most jobs start with the same conversation about access, levels and drainage." image="/images/site/servicesHero.webp" />
       <section className="section-padding">
         <div className="container-page">

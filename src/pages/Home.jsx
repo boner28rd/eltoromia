@@ -52,7 +52,7 @@ export default function Home() {
       <section className="section-padding bg-white">
         <div className="container-page grid gap-12 lg:grid-cols-2 lg:items-center">
           <Reveal>
-            <img src={company.story.image} alt="" className="aspect-[4/5] w-full rounded-lg object-cover shadow-premium" />
+            <img src={company.story.image} alt="Porcelain garden patio with a raised timber planter and outdoor seating." width="1000" height="750" loading="lazy" decoding="async" className="aspect-[4/5] w-full rounded-lg object-cover shadow-premium" />
           </Reveal>
           <Reveal delay={120}>
             <p className="eyebrow">{company.story.eyebrow}</p>
