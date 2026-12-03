@@ -28,3 +28,5 @@ source-photos/
 /.gitignore
 
 .vs/
+/.config-studio/backups
+/obj/Debug
