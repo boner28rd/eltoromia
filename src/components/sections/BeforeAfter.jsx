@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { asset } from "../../utils/asset.js";
 import ButtonLink from "../ui/ButtonLink.jsx";
 
 /**
@@ -59,10 +60,10 @@ export default function BeforeAfter({ project, eyebrow = "Before and after" }) {
               className="relative aspect-[4/3] w-full touch-pan-y select-none overflow-hidden rounded-lg bg-charcoal"
               onPointerDown={(event) => { draggingRef.current = true; setFromClientX(event.clientX); }}
             >
-              <img src={project.afterImage} alt={`${project.title}, after`} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" draggable="false" />
+              <img src={asset(project.afterImage)} alt={`${project.title}, after`} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" draggable="false" />
               {/* Clipped rather than width-constrained, so the before shot never squashes as the handle moves. */}
               <img
-                src={project.beforeImage}
+                src={asset(project.beforeImage)}
                 alt={`${project.title}, before`}
                 loading="lazy"
                 decoding="async"

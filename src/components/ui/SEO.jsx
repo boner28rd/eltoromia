@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import company from "../../data/company.json";
+import { absoluteAsset } from "../../utils/asset.js";
 
 function upsertMeta(selector, attributes) {
   let element = document.head.querySelector(selector);
@@ -23,14 +24,14 @@ function upsertCanonical(href) {
 export default function SEO({ title, description, image }) {
   const pageTitle = title || company.seo.title;
   const pageDescription = description || company.seo.description;
-  const ogImage = image || company.hero.image;
+  const ogImage = absoluteAsset(image || company.hero.image);
 
   useEffect(() => {
     const configuredOrigin = import.meta.env.VITE_PUBLIC_SITE_URL;
     const siteOrigin = (configuredOrigin || window.location.origin).replace(/\/$/, "");
     const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
     const canonicalUrl = `${siteOrigin}${pathname}`;
-    const absoluteImageUrl = new URL(ogImage, `${siteOrigin}/`).href;
+    const absoluteImageUrl = ogImage;
 
     document.title = pageTitle;
     upsertMeta('meta[name="description"]', { name: "description", content: pageDescription });

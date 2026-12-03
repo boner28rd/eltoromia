@@ -1,4 +1,5 @@
 import { CheckCircle2 } from "lucide-react";
+import { asset } from "../utils/asset.js";
 import company from "../data/company.json";
 import seoPages from "../data/seo-pages.json";
 import SEO from "../components/ui/SEO.jsx";
@@ -28,7 +29,7 @@ export default function About() {
             </div>
           </Reveal>
           <Reveal delay={100}>
-            <img src="/images/site/aboutHero.webp" alt="A finished Eltoromia lawn beside a porcelain terrace." width="1000" height="750" loading="lazy" decoding="async" className="aspect-[5/4] rounded-lg object-cover shadow-premium" />
+            <img src={asset("/images/site/aboutHero.webp")} alt="A finished Eltoromia lawn beside a porcelain terrace." width="1000" height="750" loading="lazy" decoding="async" className="aspect-[5/4] rounded-lg object-cover shadow-premium" />
           </Reveal>
         </div>
       </section>
@@ -58,7 +59,7 @@ export default function About() {
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {company.team.map((person) => (
               <article key={person.name} className="overflow-hidden rounded-lg bg-paper shadow-sm ring-1 ring-charcoal/10">
-            <img src={person.image} alt="Eltoromia landscaping signboard showing its services and completed garden projects." width="570" height="760" loading="lazy" decoding="async" className="h-72 w-full object-cover" />
+            <img src={asset(person.image)} alt="Eltoromia landscaping signboard showing its services and completed garden projects." width="570" height="760" loading="lazy" decoding="async" className="h-72 w-full object-cover" />
                 <div className="p-6">
                   <h3 className="font-display text-2xl font-extrabold">{person.name}</h3>
                   <p className="mt-1 text-sm font-extrabold uppercase tracking-[0.16em] text-clay">{person.role}</p>

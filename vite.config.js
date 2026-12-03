@@ -148,6 +148,7 @@ export default defineConfig(({ mode }) => {
   const isIndexable = env.VITE_SITE_INDEXABLE !== "false";
 
   return {
+    base: env.VITE_BASE || "/",
     define: {
       "import.meta.env.VITE_PUBLIC_SITE_URL": JSON.stringify(siteOrigin),
     },
