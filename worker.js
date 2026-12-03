@@ -48,7 +48,7 @@ export default {
       return withCacheControl(response, path);
     }
 
-    const manifestResponse = await env.ASSETS.fetch(assetRequest(request, "/route-manifest.json"));
+    const manifestResponse = await env.ASSETS.fetch(new Request(new URL("/route-manifest.json", request.url)));
     if (!manifestResponse.ok) return env.ASSETS.fetch(request);
 
     const routes = await manifestResponse.json();
